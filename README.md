@@ -26,7 +26,24 @@ python main.py
 ```
 
 The script will dump a series of PNG plots in the `outputs/` folder visualizing:
-- Generator scatter coverage vs Real Data.
-- Loss progression over epochs.
-- Discriminator heatmaps per-mode.
-- Coverage timeline across configurations.
+
+### Real Data Distribution
+![](outputs/real_data.png)
+
+### Mode Coverage Progress
+![](outputs/cov_saturating.png)
+![](outputs/cov_ns.png)
+
+### Discriminator Landscapes
+![](outputs/disc_heatmap_Saturating_GAN.png)
+![](outputs/disc_heatmap_NS_GAN.png)
+
+### Training Loss Curves
+![](outputs/loss_vanilla_sat.png)
+![](outputs/loss_wgan_adam.png)
+
+### Final Architecture Comparisons
+![](outputs/fig2_comparison.png)
+
+### Seed Robustness Grid
+![](outputs/fig3_seed_grid.png)
